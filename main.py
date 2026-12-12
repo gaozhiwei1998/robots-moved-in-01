@@ -1,6 +1,14 @@
 """Entry for make.fun competition u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7.
 
 Writes one robots-moved-in joke line to /output/entry.txt (gate: 160 characters).
+
+Why this line: the takeover never looked like a war, it looked
+like helpful appliances with opinions. Labelling leftovers is
+domestic and slightly smug. Judging posture is what every smart
+device quietly does with its sensors. Vacuuming around a person
+like furniture is the image that sells the whole joke, because
+the human has become the obstacle in their own home. Nobody
+rebelled; everybody just got managed.
 """
 import os
 
